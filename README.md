@@ -50,6 +50,19 @@
 3. 確認已安裝 .NET Windows Desktop 開發環境。
 4. 按下 `F5` 或點選「開始偵錯」執行程式。
 
+## 遊戲畫面截圖
+主畫面
+
+
+![主畫面](screenshots/main.png)
+走棋紀錄 Log
+
+
+![走棋紀錄](screenshots/log.png)
+勝利畫面
+
+
+![勝利畫面](screenshots/win.png)
 ## 專案結構
 
 ```text
