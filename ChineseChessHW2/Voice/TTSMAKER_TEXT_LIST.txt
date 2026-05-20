@@ -1,0 +1,40 @@
+ChineseChessHW2 v6 語音說明
+============================
+
+v6 預設使用 Windows 內建 SAPI 自然語音播報，所以通常不需要自己準備 wav 檔。
+這樣可以依照每一步的實際內容動態朗讀，例如：
+- 紅方車，已移動。
+- 黑方馬，吃掉紅方兵。
+- 紅方被將軍，請解除危險。
+
+如果老師要求一定要使用 TTSMaker 產生語音檔，可以到：
+https://ttsmaker.com/zh-hk
+
+建議設定：
+1. 語言：中文 / 國語
+2. 聲音：選比較自然的女聲或男聲
+3. 語速：0.90 到 0.95
+4. 停頓：句尾加句號，短句之間加逗號
+5. 格式：wav
+
+建議重新產生以下固定提示音，檔名請保持相同並覆蓋本資料夾內的同名檔案：
+
+voice_on.wav         語音提示已開啟。現在會用比較自然的語速播報。
+game_start.wav       遊戲開始。紅方先行，請點選棋子。
+choose_own_piece.wav 請選擇自己的棋子。
+cancel_select.wav    已取消選取。
+piece_selected.wav   已選取棋子，請選擇移動位置。
+invalid_move.wav     這一步不合法，請重新選擇。
+red_win.wav          紅方獲勝，遊戲結束。
+black_win.wav        黑方獲勝，遊戲結束。
+red_move.wav         紅方棋子已移動。
+black_move.wav       黑方棋子已移動。
+red_capture.wav      紅方棋子完成吃子。
+black_capture.wav    黑方棋子完成吃子。
+red_check.wav        紅方被將軍，請解除危險。
+black_check.wav      黑方被將軍，請解除危險。
+red_turn.wav         輪到紅方下棋。
+black_turn.wav       輪到黑方下棋。
+
+注意：v6 程式會優先使用系統自然語音，只有在系統語音不可用時才會播放這些 wav 備用檔。
+如果你想強制使用 wav，可以到 Program.cs 將 preferNaturalSystemVoice 改成 false。

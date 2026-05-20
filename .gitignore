@@ -1,0 +1,12 @@
+# Visual Studio / Windows Forms
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

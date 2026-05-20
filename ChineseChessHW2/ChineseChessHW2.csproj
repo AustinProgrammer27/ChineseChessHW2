@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="Voice\*.wav" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Voice\TTSMAKER_TEXT_LIST.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
